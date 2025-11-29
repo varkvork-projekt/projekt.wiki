@@ -45,3 +45,15 @@
 ---
 
 ## Failide struktuur
+
+    /
+    ├── README.md
+    ├── docs/
+    │   ├── dokumentatsioon_est.md
+    │   └── documentation_eng.md
+    ├── src/
+    │   └── (kood)
+    ├── schematics/
+    │   └── (skeemid, pildid)
+    └── tests/
+        └── (testiraportid)
