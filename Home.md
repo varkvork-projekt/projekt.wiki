@@ -24,6 +24,7 @@ Ainetevahelise digiloovtöö projekt, kus õpilased loovad asjade interneti (IoT
 - Rollid jaotate ise
 
 ## Tähtajad
+
 | Etapp | Tähtaeg |
 |-------|---------|
 | Käivitus ja idee | 1. nädal |
