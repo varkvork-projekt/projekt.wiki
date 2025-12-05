@@ -1,6 +1,6 @@
 ## Projekti ülevaade
 
-Ainetevahelise digiloovtöö projekt, kus õpilased loovad asjade interneti (IoT) lahenduse prototüübi.
+Ainetevahelise digiloovtöö projekt, kus õpilased loovad asjade interneti (IoT) lahenduse õppestendi.
 
 ## Lõimingained
 
