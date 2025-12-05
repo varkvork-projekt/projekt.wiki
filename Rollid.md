@@ -1,158 +1,95 @@
-# Töökorraldus GitHubis
+# Meeskonna rollid
 
-See juhend selgitab kuidas kasutada GitHubi projekti haldamiseks.
-
----
-
-## 1. Issues (ülesanded)
-
-### Issue loomine
-
-1. Mine **Issues** → **New issue**
-2. Kirjuta selge pealkiri (nt "Loo temperatuurianduri skeem")
-3. Lisa kirjeldus: mis vaja teha, kes vastutab, millal valmis
-4. Lisa label: `etapp-1`, `etapp-2`, jne
-5. Määra assignee (kes teeb)
-
-### Issue sulgemine
-
-Kui ülesanne on tehtud:
-- Märgi kõik checkboxid ✓
-- Kirjuta kommentaar: mis tehti
-- Kliki **Close issue**
+Projekti edu sõltub heast koostööst. Iga liige valib ühe või kaks rolli vastavalt oma tugevustele ja huvidele.
 
 ---
 
-## 2. Projects board (Kanban)
+## 1. Projektijuht / Analüütik
 
-### Tulbad
+**Vastutus:** Projekti koordineerimine ja suhtlus
 
-| Tulp | Tähendus |
-|------|----------|
-| **To Do** | Ülesanded mis tuleb teha |
-| **In Progress** | Praegu töös |
-| **Review** | Valmis, ootab ülevaatust |
-| **Done** | Lõpetatud |
+### Ülesanded
+- Koordineerib tööd ja ajakava
+- Suhtleb kooli juhendajaga ja kliendiga
+- Koostab ülevaate nõuetest ja tingimustest
+- Kogub infot seadmete ja materjalide kohta
+- Koordineerib kuluarvutust
+- Uuendab Projects board'i ja Issues't
+- Korraldab iganädalaseid koosolekuid
 
-### Kuidas kasutada
-
-1. Ava **Projects**
-2. Lohista Issue'd õigesse tulpa
-3. Uuenda iganädalaselt
-
----
-
-## 3. Commits ja versioonihaldus
-
-### Commit message'id
-
-Kirjuta **selged ja kirjeldavad** sõnumid:
-
-✅ Hea:
-- `Lisa LED skeemi joonis`
-- `Paranda temperatuuri lugemise koodi`
-- `Uuenda komponentide nimekirja`
-
-❌ Halb:
-- `fix`
-- `update`
-- `test`
-
-### Failistruktuur
-
-```
-projekt/
-├── README.md              # Projekti ülevaade
-├── docs/
-│   ├── nouded.md         # Nõuded ja eesmärgid
-│   ├── persoonad.md      # Persoonad ja stsenaariumid
-│   ├── eelarve.md        # Kuluarvutus
-│   ├── juhend.md         # Ehitusjuhend
-│   └── testiraport.md    # Testimise tulemused
-├── src/
-│   ├── main.py           # Peamine kood (kui on)
-│   └── config.json       # Seaded
-├── schematics/
-│   ├── layout.png        # Paigutussk eem
-│   └── wiring.pdf        # Ühendusskeemid
-└── images/
-    └── photos/           # Fotod stendist
-```
+### Oskused
+- Organiseeritud
+- Hea suhtleja
+- Ajaplaneerimine
+- Dokumenteerimine
 
 ---
 
-## 4. Iganädalane rutiin
+## 2. Disainer / Visuaalse lahenduse vastutaja
 
-### Esmaspäev - Nädala algus
+**Vastutus:** Stendi väljanägemine ja kasutajakogemus
 
-- [ ] Koosolek (15-30 min):
-  - Mis sai eelmisel nädalal tehtud?
-  - Mis on sellel nädalal plaanis?
-  - Kas on probleeme?
-- [ ] Uuenda Projects board'i
-- [ ] Loo uued Issues'd kui vaja
+### Ülesanded
+- Kujundab stendi visuaalse lahenduse
+- Otsustab seadmete paigutuse
+- Organiseerib juhtmete ja komponentide paigutust
+- Tegeleb stendi esteetikaga
+- Loob kasutajaliidese prototüübi (kui on digitaalne komponent)
+- Teeb sildid, juhised, navigeerimise skeemi
+- Teeb fotod ja videod dokumenteerimiseks
 
-### Reede - Nädala lõpp
-
-- [ ] Nädala kokkuvõte:
-  - Lisa kommentaar peamisesse Issue'sse
-  - Mis õnnestus? Mis ei õnnestunud?
-- [ ] Planeeri järgmine nädal
-
----
-
-## 5. Suhtlus
-
-### Meeskonnasisene
-
-- **Issues kommentaarid** - küsimused ja vastused
-- **Projects board** - hetkeseisu nägemine
-- Kokkuleppel: Discord, Teams, Slack vms
-
-### Juhendajaga
-
-- **GitHub Discussions** - ametlikud küsimused
-- **E-post** - tähtsamad küsimused
-- **Issues mention** - kasuta `@juhendaja` kui vaja tähelepanu
+### Oskused
+- Visuaalne mõtlemine
+- Graafiline disain
+- Kasutajakogemuse (UX) mõistmine
+- Tähelepanu detailidele
 
 ---
 
-## 6. Wiki kasutamine
+## 3. Riistvara / IoT integratsiooni vastutaja
 
-Wiki on projekti dokumentatsiooni keskus:
+**Vastutus:** Tehniline teostus ja seadmete integratsioon
 
-- **Home** - projekti ülevaade
-- **Etapid** - mida millal teha
-- **Rollid** - kes vastutab millegi eest
-- **Hindamine** - kuidas hinnatakse
-- **Töökorraldus** - see leht
+### Ülesanded
+- Valib sobivad seadmed (andurid, mikroarvuti, toiteallikas)
+- Kaardistab vajaminevad materjalid ja montaaži tarvete loendi
+- Aitab koostada e-poe linkidega kuluarvutust
+- Vastutab stendi füüsilise ehituse eest
+- Ühendab seadmed ja testib ühendusi
+- Kirjutab vajalikku koodi (kui on tarkvara komponent)
+- Tegeleb veaotsingu ja testimisega
 
-### Wiki uuendamine
-
-1. Mine **Wiki** → vali leht
-2. Kliki **Edit**
-3. Muuda teksti (Markdown)
-4. **Save page**
-
----
-
-## 7. Näpunäited
-
-✅ **Tee sageli väikseid commit'e** - mitte üks suur commit projekti lõpus
-
-✅ **Dokumenteeri jooksvalt** - ära jäta lõppu
-
-✅ **Küsi abi varakult** - ära oota kuni kinni jääd
-
-✅ **Kasuta checkboxe** - `- [ ]` Issues't kirjeldades
-
-✅ **Lisa pildid** - skeemid, fotod, diagrammid
+### Oskused
+- Tehniline mõtlemine
+- Elektroonikas orienteerumine
+- Programmeerimine (baastasandil)
+- Probleemilahendus
 
 ---
 
-## Abi ja ressursid
+## Rollide kohandamine
 
-- [GitHub Skills](https://skills.github.com/) - GitHubi õppimine
-- [Markdown juhend](https://www.markdownguide.org/) - Wiki vormindamine
-- [DigiTaru metoodika](https://web.htk.tlu.ee/digitaru/projekt/) - projekti raamistik
-- Juhendaja - küsi kui midagi ebaselge!
+- **Väike meeskond (3 liiget):** Üks liige võib võtta 2 rolli (nt projektijuht + analüütik)
+- **Suurem meeskond (4 liiget):** Rollid võib täpsemalt jagada või lisada spetsialiseerumist
+
+---
+
+## Meeskonna koosseis
+
+Täitke see tabel oma rühma liikmetega:
+
+| Nimi | Roll(id) | GitHub kasutajanimi | E-post |
+|------|----------|-------------------|--------|
+|      |          |                   |        |
+|      |          |                   |        |
+|      |          |                   |        |
+|      |          |                   |        |
+
+---
+
+## Tähtis!
+
+✅ Kõik liikmed aitavad kõiki - rollid ei ole jäigad  
+✅ Vahetage rolle vajadusel  
+✅ Kommunikatsioon on võti edu saavutamiseks  
+✅ Küsige abi kui vaja

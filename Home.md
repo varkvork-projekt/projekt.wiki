@@ -1,41 +1,44 @@
-# IoT Stendi Loomise Projekt
+# IoT Stendi Projekt
 
-Tere tulemast DigiTaru projektihalduse keskkonda!
+## Mis see on?
 
-## Projekti eesmärk
+Loome **IoT stendi** - interaktiivse õppevahendi mis näitab kuidas nutikodu asjad töötavad.
 
-Luua **IoT stend** kutsekooli jaoks - interaktiivne õppevahend, mis demonstreerib nutikodu lahendusi tulevastele õppijatele.
+## Kuidas see töötab?
+
+```
+Issue 1 tekib → Teed ära → Sulged → Issue 2 tekib → ... → VALMIS!
+```
+
+**Ülesanded tekivad automaatselt!** Sina pead ainult:
+1. Lugema Issue't
+2. Tegema ülesande
+3. Sulgema Issue
 
 ## Põhiinfo
 
-- **Klass:** 11. klass
-- **Formaat:** DigiTaru projekt (rühmatöö)
-- **Meeskond:** 3-4 õpilast
-- **Kestus:** 8-16 nädalat
-- **Tulemus:** Töötav IoT demo stend + dokumentatsioon
-
-## Lõiming
-
-| Valdkond | Fookus |
-|----------|--------|
-| **Riistvara** | Seadmete valimine, ühendamine, elektriahel |
-| **Tarkvara** | Programmeerimine, andmete töötlus |
-| **Disain** | Visuaalne lahendus, kasutajaliides |
-| **Dokumentatsioon** | Juhendmaterjalid, kasutusjuhendid |
+| | |
+|---|---|
+| **Meeskond** | 3-4 õpilast |
+| **Kestus** | 8-16 nädalat |
+| **Etapid** | 8 tükki |
+| **Tulemus** | Töötav stend + dokumentatsioon |
 
 ## Kiirlingid
 
-- 📋 [Etapid](Etapid) - projekti sammud ja tähtajad
-- 👥 [Rollid](Rollid) - meeskonna rollid
-- ✅ [Hindamine](Hindamine) - hindamiskriteeriumid
-- 🔧 [Töökorraldus](Töökorraldus) - kuidas GitHubi kasutada
+| Link | Mis seal on? |
+|------|--------------|
+| 📋 [Issues](../../issues) | **Sinu ülesanded** - vaata siit! |
+| 📊 [Projects](../../projects) | Kanban board |
+| 💬 [Discussions](../../discussions) | Küsimused ja teated |
 
-## Õppematerjalid
+## Wiki lehed
 
-- [DigiTaru metoodika](https://web.htk.tlu.ee/digitaru/projekt/front-matter/introduction/)
-- [Issues](/../../issues) - projekti ülesanded
-- [Projects](/../../projects) - töölaud
+- [Etapid](Etapid) - 8 etapi kirjeldused
+- [Rollid](Rollid) - kes mida teeb
+- [Hindamine](Hindamine) - kuidas hinnatakse
+- [Töökorraldus](Töökorraldus) - kuidas GitHubi kasutada
 
 ---
 
-**Edu projektiga! 🚀**
+**Alusta → vaata [Issues](../../issues)! 🚀**

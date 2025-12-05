@@ -1,140 +1,82 @@
-# Projekti etapid
+# 8 Etappi
 
-Projekt koosneb 8 etapist. Iga etapp eeldab eelmise lõpetamist.
-
----
-
-## Etapp 1: Eesmärgi ja nõuete määratlemine
-
-**Kestus:** 1 nädal
-
-### Ülesanded
-- [ ] Defineerida stendi eesmärk (mis probleem lahendab, kellele suunatud)
-- [ ] Kirjeldada nõuded (suurus, esteetika, ohutus, portatiivsus, ruuminõuded)
-- [ ] Määrata sihtgrupp (uued õppijad, külalised, huviring)
-- [ ] Dokumenteerida Wiki lehel
-
-### Tulemus
-Wiki leht projekti eesmärkide ja nõuetega.
+Iga etapp = 1 Issue. Kui sulged, tuleb järgmine automaatselt!
 
 ---
 
-## Etapp 2: Idee genereerimine & valik
+## Ülevaade
 
-**Kestus:** 1-2 nädalat
-
-### Ülesanded
-- [ ] Brainstorm: millised nutikodu funktsioonid stendil demonstreerida
-- [ ] Kaaluda erinevaid konfiguratsioone (realistlikkus, eelarve, pedagoogiline väärtus)
-- [ ] Valida 1-2 peamist funktsionaalsust
-- [ ] Dokumenteerida valikud ja põhjendused
-
-### Tulemus
-Projekti kontseptsioon koos valitud funktsionaalsustega.
-
----
-
-## Etapp 3: Persoonad ja kasutusstsenaariumid
-
-**Kestus:** 1 nädal
-
-### Ülesanded
-- [ ] Luua persoonad (kes on stendi kasutajad/vaatajad)
-- [ ] Kirjutada kasutusstsenaariumid (kuidas inimene stendiga suhtleb)
-- [ ] Kaardistada kasutaja teekond (user journey)
-- [ ] Dokumenteerida põhjendused disainiotsustele
-
-### Tulemus
-Persoonade ja stsenaariumite dokument.
+| # | Etapp | Aeg | Mida teed? |
+|---|-------|-----|------------|
+| 1 | Nõuded | 1 nädal | Mis me teeme ja miks |
+| 2 | Idee | 1-2 nädalat | Vali funktsioonid |
+| 3 | Persoonad | 1 nädal | Kes kasutab? |
+| 4 | Disain | 1-2 nädalat | Joonised ja skeemid |
+| 5 | Eelarve | 1-2 nädalat | Mida osta, kui palju maksab |
+| 6 | Ehitamine | 2-3 nädalat | Pane kokku! |
+| 7 | Testimine | 1-2 nädalat | Kas töötab? |
+| 8 | Esitlus | 1-2 nädalat | Näita teistele |
 
 ---
 
-## Etapp 4: Esmane prototüüp (kontseptuaalne)
+## Etapp 1: Nõuded
 
-**Kestus:** 1-2 nädalat
-
-### Ülesanded
-- [ ] Kujundada stendi visuaalne skeem (kõrgus, laius, sügavus)
-- [ ] Kavandada seadmete asukohad ja juhtmete rajad
-- [ ] Teha visuaalne prototüüp (paber või digitaalne)
-- [ ] Kui on digitaalne liides, siis selle prototüüp
-
-### Tulemus
-Visuaalne prototüüp koos paigutusskeemidega.
+**Mida teed:** Pane kirja mis stendi teete ja miks  
+**Tulemus:** Wiki leht eesmärkidega  
+**Vastutab:** Projektijuht
 
 ---
 
-## Etapp 5: Detailne planeerimine
+## Etapp 2: Idee
 
-**Kestus:** 1-2 nädalat
-
-### Ülesanded
-- [ ] Koostada komponentide nimekiri (seadmed, andurid, juhtmed, kinnitused)
-- [ ] Kaardistada montaaži- ja töövahendid
-- [ ] Teha e-poes kuluarvutus (hind, kogus, link)
-- [ ] Hinnangud: seadmete maksumus, materjalid, lisakulud
-
-### Tulemus
-Täielik komponentide ja materjalide nimekiri koos eelarve ja e-poe linkidega.
+**Mida teed:** Ajurünnak, vali 1-2 funktsiooni  
+**Tulemus:** `docs/idee.md`  
+**Vastutab:** Kogu grupp
 
 ---
 
-## Etapp 6: Prototüübi kokkuehitamine
+## Etapp 3: Persoonad
 
-**Kestus:** 2-3 nädalat
-
-### Ülesanded
-- [ ] Kui kool hangib komponendid, korraldage kokkupanek
-- [ ] Jaotada ülesanded: raami montaaž, seadmete paigaldus, juhtmete ühendamine
-- [ ] Testida füüsilist stendi: kas kõik töötab, kas on ohutu ja stabiilne
-
-### Tulemus
-Töötav füüsiline prototüüp.
+**Mida teed:** Kirjelda 2-3 inimest kes stendi kasutavad  
+**Tulemus:** `docs/persoonad.md`  
+**Vastutab:** Disainer + Projektijuht
 
 ---
 
-## Etapp 7: Testimine ja kasutatavuse kontroll
+## Etapp 4: Disain
 
-**Kestus:** 1-2 nädalat
-
-### Ülesanded
-- [ ] Lasta testijatel (õpilased, õpetajad) stendiga tutvuda
-- [ ] Panna tähele: kas arusaadav, kas seadmed reageerivad, kas visuaal on selge
-- [ ] Koguda tagasisidet
-- [ ] Dokumenteerida probleemid ja lahendused
-
-### Tulemus
-Testiraport koos tagasiside ja parandustega.
+**Mida teed:** Joonista kuidas stend välja näeb  
+**Tulemus:** `schematics/` + `docs/disain.md`  
+**Vastutab:** Disainer
 
 ---
 
-## Etapp 8: Lõplik viimistlus ja esitlus
+## Etapp 5: Eelarve
 
-**Kestus:** 1-2 nädalat
-
-### Ülesanded
-- [ ] Parandada testimise käigus ilmnenud vead
-- [ ] Koostada juhendmaterjal stendi ehitamiseks (samm-sammult)
-- [ ] Koostada kasutusjuhend kasutajatele
-- [ ] Valmistada ette esitlus ja demo
-- [ ] Esitada projekt koolile/huviringile
-
-### Tulemus
-Lõplik stend + dokumentatsioon + esitlus.
+**Mida teed:** Nimekiri asjadest + hinnad e-poodidest  
+**Tulemus:** `docs/eelarve.md`  
+**Vastutab:** Projektijuht + Riistvara
 
 ---
 
-## Kokkuvõte
+## Etapp 6: Ehitamine
 
-| Etapp | Kestus | Peamine tulemus |
-|-------|--------|-----------------|
-| 1. Eesmärk | 1 nädal | Nõuded ja eesmärgid |
-| 2. Idee | 1-2 nädalat | Kontseptsioon |
-| 3. Persoonad | 1 nädal | Stsenaariumid |
-| 4. Prototüüp | 1-2 nädalat | Visuaal |
-| 5. Planeerimine | 1-2 nädalat | Eelarve ja nimekiri |
-| 6. Ehitamine | 2-3 nädalat | Füüsiline stend |
-| 7. Testimine | 1-2 nädalat | Testiraport |
-| 8. Viimistlus | 1-2 nädalat | Esitlus |
+**Mida teed:** Pane stend kokku!  
+**Tulemus:** Töötav stend + `src/`  
+**Vastutab:** Riistvara (kõik aitavad)
 
-**Kokku:** 8-16 nädalat
+---
+
+## Etapp 7: Testimine
+
+**Mida teed:** Lase teistel proovida, paranda vead  
+**Tulemus:** `tests/testiraport.md`  
+**Vastutab:** Kogu grupp
+
+---
+
+## Etapp 8: Esitlus
+
+**Mida teed:** Juhendid + esitlus klassile  
+**Tulemus:** `docs/ehitusjuhend.md`, `docs/kasutusjuhend.md`, esitlus  
+**Vastutab:** Kogu grupp
