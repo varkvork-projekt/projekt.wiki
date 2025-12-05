@@ -11,7 +11,7 @@
 
 ## 2. Uurimine (2.-3. nädal)
 
-- IoT seadmete ja sensorite uurimine
+- IoT seadmete ja sensorite uurimine (milliseid seadmeid valida, mida mõõta, mida juhtida, mis protokollidega)
 - Füüsika teooria (mida mõõdame, kuidas töötab)
 - Ingliskeelsete allikate lugemine
 
