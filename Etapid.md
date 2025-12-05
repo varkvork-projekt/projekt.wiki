@@ -12,6 +12,7 @@
 ## 2. Uurimine (2.-3. nädal)
 
 - IoT seadmete ja sensorite uurimine (milliseid seadmeid valida, mida mõõta, mida juhtida, mis protokollidega)
+- Suhtlus kliendiga ja loodavala tootele nõuete sõnastamine
 - Füüsika teooria (mida mõõdame, kuidas töötab)
 - Ingliskeelsete allikate lugemine
 
@@ -21,9 +22,12 @@
 
 ## 3. Disain (4.-5. nädal)
 
+- Persoonade koostamine
+- Kasutustsenaariumite loomine
 - Prototüübi kavandamine
 - Skeemide joonistamine
 - Komponentide nimekiri
+- Eelarve (sisaldab nii IoT seadmeid kui ka paigaldusvahendeid)
 
 **Tulemus:** Disainidokument + skeemid
 
@@ -32,7 +36,7 @@
 ## 4. Ehitamine (6.-7. nädal)
 
 - Prototüübi kokkupanek
-- Koodi kirjutamine
+- Koodi kirjutamine/serverite paigaldus
 - Testimine jooksvalt
 
 **Tulemus:** Töötav prototüüp
